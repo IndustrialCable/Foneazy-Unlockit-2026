@@ -13,32 +13,21 @@ Direct installer link below.
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Foneazy Unlockit** for Windows.
-
-<p align="center">
-  <a href="https://foneazyunlockit.agikol.xyz/">
-    <img src="https://img.shields.io/badge/Download-Foneazy%20Unlockit-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Foneazy Unlockit">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Foneazy Unlockit** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[foneazyunlockit.agikol.xyz](https://foneazyunlockit.agikol.xyz/)** |
-| **Full URL** | `https://foneazyunlockit.agikol.xyz/` |
+| **Direct link** | **[Link](https://foneazyunlockit.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — foneazyunlockit.agikol.xyz](https://foneazyunlockit.agikol.xyz/)** (link above)
+1. Open **[Download](https://foneazyunlockit.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://foneazyunlockit.agikol.xyz/"><strong>⬇ Download Foneazy Unlockit now</strong></a></p>
-
----
 
 ## About Foneazy Unlockit
 
